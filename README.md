@@ -62,6 +62,6 @@ capability-orchestration-demo/
 
 ## 背景
 
-这个 demo 是从 [MyAgentAI](https://github.com/你的用户名/myagent-ai) 项目中提炼出来的核心设计模式——一个 2.5 万行的多 Agent 编排系统，最终冻结提炼出 120 行最有价值的设计模式。
+这个 demo 是从 [MyAgentAI](https://github.com/217created/myagent-ai) 项目中提炼出来的核心设计模式——一个 2.5 万行的多 Agent 编排系统，最终冻结提炼出 120 行最有价值的设计模式。
 
 详细故事见博客：[我冻结了上万行项目，只提炼了 120 行设计模式]()
